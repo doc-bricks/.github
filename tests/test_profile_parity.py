@@ -99,9 +99,9 @@ def test_private_repo_leak_guard():
             assert private_repo not in content, "Private repository name found in public docs"
 
 def test_check_timestamp_parity():
-    """Verify verification date 2026-10-13 across profile files."""
-    expected_iso = "2026-11-02"
-    expected_de = "2. November 2026"
+    """Verify verification date 2026-12-05 across profile files."""
+    expected_iso = "2026-12-05"
+    expected_de = "5. Dezember 2026"
 
     en_content = get_file_content("profile/README.md")
     assert expected_iso in en_content

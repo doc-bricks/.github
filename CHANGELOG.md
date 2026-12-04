@@ -4,8 +4,9 @@
 
 ### Changed
 - Turnusgemäße Profil-Gesundheits- und Discoverability-Prüfung (`[GITHUBBOT_ORGA_README_MD_STARTSEITE_HEALTH]`) für doc-bricks durchgeführt.
-- Synchronized public repository verification date to `2026-11-02` across `README.md`, `profile/README.md`, `profile/README_de.md`, and `llms.txt`.
-- Fixed MailProcessor showcase banner image URL in `profile/README.md` and `profile/README_de.md` (resolved 404 by directing to raw GitHub usercontent).
+- Refreshed the repository inventory verification date to `2026-12-05` across `README.md`, `profile/README.md`, `profile/README_de.md`, and `llms.txt`; all 12 active public repositories remain represented.
+- Refreshed both complete activity snapshots from live UTC `pushed_at` dates, led by UniversalDocsGrabber (2026-12-01), UniversalInvoiceMail and llm-note (2026-11-30), DokuZen (2026-11-27), MailProcessor (2026-11-26), and PDFtoPDFocr (2026-11-24).
+- Fixed MailProcessor showcase banner image URLs in both profile READMEs by switching to raw GitHub content URLs.
 - Harmonized showcase banner layout across organization profiles to 700px width with modern 16px vertical spacing.
 - Refreshed "Current Public Activity Snapshot" ("Aktueller öffentlicher Aktivitäts-Snapshot") with latest live UTC `pushed_at` timestamps across all 12 public repositories (reflecting recent updates across 7 software repositories from 2026-10-31 to 2026-11-02).
 - Updated automated contract test suite in `tests/test_profile_parity.py` with refreshed verification timestamp parity and added showcase banner URL contract test.

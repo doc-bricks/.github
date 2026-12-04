@@ -14,14 +14,14 @@
   <a href="https://github.com/ellmos-ai"><img src="https://img.shields.io/badge/Ökosystem-ellmos--ai-purple?style=flat-square&logo=github" alt="Ökosystem: ellmos-ai" /></a>
   <a href="https://github.com/doc-bricks"><img src="https://img.shields.io/badge/Fokus-Local--First_Dokumentenwerkzeuge-emerald?style=flat-square" alt="Fokus" /></a>
   <a href="https://github.com/doc-bricks"><img src="https://img.shields.io/badge/Datenschutz-Lokalbetrieb-purple?style=flat-square" alt="Lokalbetrieb mit optionalen Online-Diensten" /></a>
-  <a href="https://github.com/doc-bricks/.github"><img src="https://img.shields.io/badge/Geprüft-2026--11--02-blue?style=flat-square" alt="Geprüft 2026-11-02" /></a>
+  <a href="https://github.com/doc-bricks/.github"><img src="https://img.shields.io/badge/Geprüft-2026--12--05-blue?style=flat-square" alt="Geprüft 2026-12-05" /></a>
   <a href="https://github.com/doc-bricks/.github/blob/main/llms.txt"><img src="https://img.shields.io/badge/LLM_Kontext-llms.txt-orange?style=flat-square" alt="LLM-Kontext" /></a>
   <a href="https://github.com/doc-bricks/.github/blob/main/profile/README.md"><img src="https://img.shields.io/badge/Sprache-English-blue?style=flat-square" alt="Englische Version" /></a>
 </p>
 
 > [!NOTE]
 > **Local-First & LLM-Bereit:** Dokumentenbibliotheken, PDFs und Notizen werden lokal verarbeitet. Optionale Mail-Integrationen verbinden sich mit dem von Ihnen eingerichteten Gmail- oder IMAP-Anbieter. Maschinenlesbarer Kontext für LLM-Agenten und Crawler steht in [`llms.txt`](https://github.com/doc-bricks/.github/blob/main/llms.txt) bereit.
-> Öffentlicher Index verifiziert anhand der Live-GitHub-API: **2. November 2026**.
+> Öffentlicher Index verifiziert anhand der Live-GitHub-API: **5. Dezember 2026**.
 
 > [!TIP]
 > **English Version:** For the English version of this organization profile, see [`profile/README.md`](https://github.com/doc-bricks/.github/blob/main/profile/README.md).
@@ -126,7 +126,7 @@ Weitere Repositories ohne eigenes Artwork: **[.github](https://github.com/doc-br
 
 ## Verzeichnis der öffentlichen Repositories
 
-Dieser Index führt jedes öffentliche doc-bricks-Repository auf GitHub mit Stand **2. November 2026** auf. Private oder interne Repositories werden im öffentlichen Profil bewusst nicht aufgeführt.
+Dieser Index führt jedes öffentliche doc-bricks-Repository auf GitHub mit Stand **5. Dezember 2026** auf. Private oder interne Repositories werden im öffentlichen Profil bewusst nicht aufgeführt.
 
 | Repository | Rolle | Beschreibung |
 |---|---|---|
@@ -147,23 +147,22 @@ Dieser Index führt jedes öffentliche doc-bricks-Repository auf GitHub mit Stan
 
 ## Aktueller öffentlicher Aktivitäts-Snapshot
 
-Live-Aktivität verifiziert via GitHub API am **2. November 2026** (UTC-Datum der API-Eigenschaft `pushed_at`):
+Live-Aktivität verifiziert via GitHub API am **5. Dezember 2026** (UTC-Datum der API-Eigenschaft `pushed_at`):
 
 | Repository | Letzter öffentlicher Push (UTC) | Fokus & Navigationszweck |
 |---|---:|---|
-| **[llm-note](https://github.com/doc-bricks/llm-note)** | **2026-11-02** | Local-First-SQLite-Notizbuch für Menschen mit KI-Assistenz und Plaintext-Notizbüchern |
-| **[UniversalInvoiceMail](https://github.com/doc-bricks/UniversalInvoiceMail)** | **2026-11-02** | Lokales Windows-Archiv für Rechnungen und Belege mit IMAP/Gmail, OCR, PDF-Konvertierung und DATEV-CSV-Export |
-| **[DokuZen](https://github.com/doc-bricks/DokuZen)** | **2026-11-02** | Lokaler PySide6-Dokumenten- und PDF-Arbeitsbereich mit 22 Werkzeugen für Bearbeitung, OCR, Schwärzung und Konvertierung |
-| **[CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown)** | **2026-11-02** | Lokaler Markdown-Viewer/Editor mit Lesemodus, PDF-Export, Sitzungsübergabe und PWA-Begleiter |
-| **[MediaBrain](https://github.com/doc-bricks/MediaBrain)** | **2026-11-02** | Lokale PySide6-Medienbibliothek mit Playlists, Anbietererkennung, Tags, Sperrliste und privater SQLite-Ablage |
-| **[PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr)** | **2026-11-02** | Lokale PySide6-/Tesseract-OCR für durchsuchbare PDFs mit portablen Windows-Builds |
+| **[UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber)** | **2026-12-01** | Lokaler IMAP-/Gmail-Anhangsimport mit OCR, PDF-Konvertierung, Dublettenerkennung und Prüf-Workflows |
+| **[UniversalInvoiceMail](https://github.com/doc-bricks/UniversalInvoiceMail)** | **2026-11-30** | Lokales Windows-Archiv für Rechnungen und Belege mit IMAP/Gmail, OCR, PDF-Konvertierung und DATEV-CSV-Export |
+| **[llm-note](https://github.com/doc-bricks/llm-note)** | **2026-11-30** | Local-First-SQLite-Notizbuch für Menschen mit KI-Assistenz und Plaintext-Notizbüchern |
+| **[DokuZen](https://github.com/doc-bricks/DokuZen)** | **2026-11-27** | Lokaler PySide6-Dokumenten- und PDF-Arbeitsbereich mit 22 Werkzeugen für Bearbeitung, OCR, Schwärzung und Konvertierung |
+| **[MailProcessor](https://github.com/doc-bricks/MailProcessor)** | **2026-11-26** | System-Tray-Starter für UniversalMailCleaner, UniversalDocsGrabber und UniversalInvoiceMail |
+| **[PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr)** | **2026-11-24** | Lokale PySide6-/Tesseract-OCR für durchsuchbare PDFs mit portablen Windows-Builds |
+| **[CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown)** | **2026-11-22** | Lokaler Markdown-Viewer/Editor mit Lesemodus, PDF-Export, Sitzungsübergabe und PWA-Begleiter |
+| **[DokuReader](https://github.com/doc-bricks/DokuReader)** | **2026-11-22** | Lokale Dokumentenbibliothek mit Themenorganisation, Vorschauen, Lesestatus, PDF-Bündelung und Metadaten-JSON-Export |
+| **[MediaBrain](https://github.com/doc-bricks/MediaBrain)** | **2026-11-22** | Lokale PySide6-Medienbibliothek mit Playlists, Anbietererkennung, Tags, Sperrliste und privater SQLite-Ablage |
 | **[.github](https://github.com/doc-bricks/.github)** | **2026-11-02** | Organisationsprofil, gemeinsame Community-Dateien und maschinenlesbarer Organisationskontext |
-| **[DokuReader](https://github.com/doc-bricks/DokuReader)** | **2026-11-01** | Lokale Dokumentenbibliothek mit Themenorganisation, Vorschauen, Lesestatus, PDF-Bündelung und Metadaten-JSON-Export |
 | **[UniversalMailCleaner](https://github.com/doc-bricks/UniversalMailCleaner)** | **2026-11-01** | Gmail-/IMAP-Postfachbereinigung mit sicherem Papierkorbmodus, Labels, Zeitplaner und Großdatei-Bereinigung |
-| **[UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber)** | **2026-11-01** | Lokaler IMAP-/Gmail-Anhangsimport mit OCR, PDF-Konvertierung, Dublettenerkennung und Prüf-Workflows |
-| **[MailProcessor](https://github.com/doc-bricks/MailProcessor)** | **2026-10-31** | System-Tray-Starter für UniversalMailCleaner, UniversalDocsGrabber und UniversalInvoiceMail |
 | **[LitZentrum](https://github.com/doc-bricks/LitZentrum)** | **2026-10-04** | Local-First-Literaturverwaltung für PDFs, BibTeX und JSON-Export |
----
 
 ## Projekt-Familien
 
