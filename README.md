@@ -1,59 +1,33 @@
-# doc-bricks .github
+# doc-bricks .github (Redirect Shell)
 
-<p align="center">
-  <a href="https://github.com/doc-bricks/.github"><img src="https://img.shields.io/badge/Public_Repos-12-blue?style=flat-square&logo=github" alt="Public Repositories" /></a>
-  <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Umbrella-open--bricks-blue?style=flat-square&logo=github" alt="Umbrella: open-bricks" /></a>
-  <a href="https://github.com/ellmos-ai"><img src="https://img.shields.io/badge/Ecosystem-ellmos--ai-purple?style=flat-square&logo=github" alt="Ecosystem: ellmos-ai" /></a>
-  <a href="https://github.com/doc-bricks"><img src="https://img.shields.io/badge/Focus-Local--First_Document_Tools-emerald?style=flat-square" alt="Focus" /></a>
-  <a href="https://github.com/doc-bricks"><img src="https://img.shields.io/badge/Privacy-Local--First-purple?style=flat-square" alt="Local-first privacy" /></a>
-  <a href="https://github.com/doc-bricks/.github"><img src="https://img.shields.io/badge/Verified-2026--10--13-blue?style=flat-square" alt="Verified 2026-10-13" /></a>
-  <a href="https://github.com/doc-bricks/.github/blob/main/llms.txt"><img src="https://img.shields.io/badge/LLM_Context-llms.txt-orange?style=flat-square" alt="LLM Context" /></a>
-  <a href="profile/README_de.md"><img src="https://img.shields.io/badge/Language-Deutsch-blue?style=flat-square" alt="German Version" /></a>
-</p>
+<!-- public-index-last-checked: 2026-12-07 -->
 
-> [!NOTE]
-> **Organization Landing Pages:** The official organization profiles are located in [`profile/README.md`](profile/README.md) (English) and [`profile/README_de.md`](profile/README_de.md) (Deutsch).
+Organization redirect profile for [doc-bricks](https://github.com/doc-bricks) — **moved to [13upto200](https://github.com/13upto200)**.
 
-This repository contains the public organization profile and shared community-health files for [doc-bricks](https://github.com/doc-bricks).
+As of **2026-12-07**, `doc-bricks` holds **0 active domain repositories**; only [`.github`](https://github.com/doc-bricks/.github) remains here as a redirect shell. All public document, Markdown, PDF, OCR, literature, mail-intake, media, and note tools have moved to **[13upto200](https://github.com/13upto200)**. For the companion personal LLM assistant ecosystem, see **[open201miles](https://github.com/open201miles)**.
 
-The profile README in [`profile/README.md`](profile/README.md) (and German version in [`profile/README_de.md`](profile/README_de.md)) is the landing page shown on the doc-bricks GitHub organization. It introduces local-first desktop tools for reading, OCR, PDF export, mail attachment intake, invoice archiving, literature management, media libraries, and LLM-ready notes.
+## Moved Repositories
 
-The public repository directory is maintained against the public GitHub organization view. Private or internal work is intentionally excluded from the public profile.
+| Repository | Canonical Location | Notes |
+|---|---|---|
+| `CleanMarkdown` | [`13upto200/CleanMarkdown`](https://github.com/13upto200/CleanMarkdown) | Distraction-free Markdown reader/editor with PDF export |
+| `DokuReader` | [`13upto200/DokuReader`](https://github.com/13upto200/DokuReader) | Local-first document library, topic trees, reading state, and PDF bundling |
+| `DokuZen` | [`13upto200/DokuZen`](https://github.com/13upto200/DokuZen) | Cross-platform document, PDF, OCR, redaction, and conversion suite |
+| `LitZentrum` | [`13upto200/LitZentrum`](https://github.com/13upto200/LitZentrum) | Academic literature catalog, BibTeX management, and PDF workspace |
+| `llm-note` | [`13upto200/llm-note`](https://github.com/13upto200/llm-note) | Local-first SQLite notebook written by AI assistants on your behalf |
+| `MailProcessor` | [`13upto200/MailProcessor`](https://github.com/13upto200/MailProcessor) | System tray launcher coordinating the local mail-intake tools |
+| `MediaBrain` | [`13upto200/MediaBrain`](https://github.com/13upto200/MediaBrain) | Local media library and playlist organizer backed by SQLite |
+| `PDFtoPDFocr` | [`13upto200/PDFtoPDFocr`](https://github.com/13upto200/PDFtoPDFocr) | Batch Tesseract OCR turning scans into searchable PDFs |
+| `UniversalDocsGrabber` | [`13upto200/UniversalDocsGrabber`](https://github.com/13upto200/UniversalDocsGrabber) | IMAP/Gmail attachment fetcher with OCR and PDF archiving |
+| `UniversalInvoiceMail` | [`13upto200/UniversalInvoiceMail`](https://github.com/13upto200/UniversalInvoiceMail) | Invoice/receipt collector with OCR and accounting-ready exports |
+| `UniversalMailCleaner` | [`13upto200/UniversalMailCleaner`](https://github.com/13upto200/UniversalMailCleaner) | Safe IMAP/Gmail mailbox cleanup with trash mode and rules |
 
-## Current Public Index
-
-Verified: 2026-10-13. The public doc-bricks organization currently exposes 12 public repositories: this `.github` profile repository plus 11 public product/tool repositories.
-
-| Repository | Role |
-|---|---|
-| [.github](https://github.com/doc-bricks/.github) | Organization profile, shared community-health files, and machine-readable org context |
-| [CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown) | Local Markdown viewer/editor with reading mode, PDF export, and PWA companion |
-| [DokuReader](https://github.com/doc-bricks/DokuReader) | Local-first document library with topic organization, previews, reading state, PDF bundling, and metadata-only JSON export |
-| [DokuZen](https://github.com/doc-bricks/DokuZen) | Cross-platform local-first PySide6 document and PDF suite combining 22 text, PDF, OCR, and file utilities |
-| [LitZentrum](https://github.com/doc-bricks/LitZentrum) | Literature manager for PDFs, BibTeX, research notes, and companion JSON export |
-| [llm-note](https://github.com/doc-bricks/llm-note) | Local-first SQLite notebook for humans, written into by their AI assistant |
-| [MailProcessor](https://github.com/doc-bricks/MailProcessor) | System tray launcher for the Universal Mail Tools family |
-| [MediaBrain](https://github.com/doc-bricks/MediaBrain) | Local-first PySide6 media library manager with smart playlists, provider detection, tags, blacklist, and private SQLite storage |
-| [PDFtoPDFocr](https://github.com/doc-bricks/PDFtoPDFocr) | Local-first PySide6/Tesseract converter for batch-producing searchable PDFs while preserving originals |
-| [UniversalDocsGrabber](https://github.com/doc-bricks/UniversalDocsGrabber) | Local-first IMAP/Gmail document downloader with OCR, PDF conversion, dedupe, and PWA review |
-| [UniversalInvoiceMail](https://github.com/doc-bricks/UniversalInvoiceMail) | Local-first Windows invoice and receipt email archiver with IMAP, Gmail API, OCR, PDF conversion, and DATEV-style CSV export |
-| [UniversalMailCleaner](https://github.com/doc-bricks/UniversalMailCleaner) | Gmail and IMAP mailbox cleaner with safe trash mode, labels, and scheduler support |
-
-## Contents
+## Files
 
 | Path | Purpose |
 |---|---|
-| `profile/README.md` | Public organization landing page (English) |
-| `profile/README_de.md` | Public organization landing page (Deutsch) |
-| `profile/logo.jpg` | Organization logo used by the profile |
-| `llms.txt` | Machine-readable organization context for LLM tools and crawlers |
-| `CONTRIBUTING.md` | Shared contribution guide |
-| `SECURITY.md` | Shared security reporting policy |
-| `CODE_OF_CONDUCT.md` | Shared community conduct rules |
-| `ISSUE_TEMPLATE/` | Organization issue templates |
-| `PULL_REQUEST_TEMPLATE.md` | Shared pull request checklist |
-| `.github/workflows/` | Community automation workflows (`stale.yml`, `welcome.yml`) |
-
-## Related Organizations
-
-[open-bricks](https://github.com/open-bricks) | [ellmos-ai](https://github.com/ellmos-ai) | [file-bricks](https://github.com/file-bricks) | [doc-bricks](https://github.com/doc-bricks) | [dev-bricks](https://github.com/dev-bricks) | [research-line](https://github.com/research-line) | [biotec-line](https://github.com/biotec-line) | [entertain-and-more](https://github.com/entertain-and-more) | [assistassets-ai](https://github.com/assistassets-ai) | [um-bruch](https://github.com/um-bruch) | [lukisch](https://github.com/lukisch)
+| `profile/README.md` | Public organization redirect profile for `github.com/doc-bricks` (English + Deutsch) |
+| `profile/README_de.md` | German organization redirect profile (`Deutsch`) |
+| `llms.txt` | Machine-readable redirect context for search engines, crawlers, and LLM tools |
+| `SECURITY.md` | Shared security contact and disclosure guidance |
+| `CHANGELOG.md` | Release and migration history |

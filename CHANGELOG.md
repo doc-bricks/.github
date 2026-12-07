@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.0] - 2026-12-07
+
+<!-- last-checked: 2026-12-07 -->
+
+### Redirect Shell Migration to `13upto200`
+- **Moved to `13upto200`:** Transferred all 11 public document, Markdown, PDF, OCR, literature, mail-intake, media, and note repositories (`CleanMarkdown`, `DokuReader`, `DokuZen`, `LitZentrum`, `llm-note`, `MailProcessor`, `MediaBrain`, `PDFtoPDFocr`, `UniversalDocsGrabber`, `UniversalInvoiceMail`, `UniversalMailCleaner`) to [`13upto200`](https://github.com/13upto200).
+- **Redirect Profile:** Converted `profile/README.md` (EN + DE), `profile/README_de.md`, `README.md`, and `llms.txt` into a concise redirect shell reflecting `0` active domain repositories remaining in `doc-bricks`, with companion link to [`open201miles`](https://github.com/open201miles).
+- **Parity Tests:** Updated `tests/test_profile_parity.py` to enforce the redirect-shell contract and guard against stale `doc-bricks/<tool>` links.
+
 ## [Unreleased]
 
 ### Changed
