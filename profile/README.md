@@ -27,7 +27,7 @@
 | **CleanMarkdown** | [`13upto200/CleanMarkdown`](https://github.com/13upto200/CleanMarkdown) | Distraction-free Markdown reader/editor with PDF export |
 | **DokuReader** | [`13upto200/DokuReader`](https://github.com/13upto200/DokuReader) | Local-first document library, topic trees, reading state, and PDF bundling |
 | **DokuZen** | [`13upto200/DokuZen`](https://github.com/13upto200/DokuZen) | Cross-platform document, PDF, OCR, redaction, and conversion suite |
-| **LitZentrum** | [`13upto200/LitZentrum`](https://github.com/13upto200/LitZentrum) | Academic literature catalog, BibTeX management, and PDF workspace |
+| **LitZen** | [`13upto200/LitZen`](https://github.com/13upto200/LitZen) | Academic literature catalog, BibTeX management, and PDF workspace |
 | **llm-note** | [`13upto200/llm-note`](https://github.com/13upto200/llm-note) | Local-first SQLite notebook written by AI assistants on your behalf |
 | **MailProcessor** | [`13upto200/MailProcessor`](https://github.com/13upto200/MailProcessor) | System tray launcher coordinating the local mail-intake tools |
 | **MediaBrain** | [`13upto200/MediaBrain`](https://github.com/13upto200/MediaBrain) | Local media library and playlist organizer backed by SQLite |
@@ -53,7 +53,7 @@ Für das begleitende persönliche LLM-Assistenz-Ökosystem siehe **[open201miles
 | **CleanMarkdown** | [`13upto200/CleanMarkdown`](https://github.com/13upto200/CleanMarkdown) | Ablenkungsfreier Markdown-Reader und -Editor mit PDF-Export |
 | **DokuReader** | [`13upto200/DokuReader`](https://github.com/13upto200/DokuReader) | Local-First-Dokumentenbibliothek mit Themenbäumen, Lesestatus und PDF-Bündelung |
 | **DokuZen** | [`13upto200/DokuZen`](https://github.com/13upto200/DokuZen) | Plattformübergreifende Dokumenten-, PDF-, OCR-, Schwärzungs- und Konvertierungssuite |
-| **LitZentrum** | [`13upto200/LitZentrum`](https://github.com/13upto200/LitZentrum) | Akademischer Literaturkatalog, BibTeX-Verwaltung und PDF-Arbeitsbereich |
+| **LitZen** | [`13upto200/LitZen`](https://github.com/13upto200/LitZen) | Akademischer Literaturkatalog, BibTeX-Verwaltung und PDF-Arbeitsbereich |
 | **llm-note** | [`13upto200/llm-note`](https://github.com/13upto200/llm-note) | Lokales SQLite-Notizbuch für Menschen, beschrieben durch KI-Assistenten |
 | **MailProcessor** | [`13upto200/MailProcessor`](https://github.com/13upto200/MailProcessor) | System-Tray-Starter für die lokalen Mail-Erfassungswerkzeuge |
 | **MediaBrain** | [`13upto200/MediaBrain`](https://github.com/13upto200/MediaBrain) | Lokale Medienbibliothek und Playlist-Verwaltung auf SQLite-Basis |

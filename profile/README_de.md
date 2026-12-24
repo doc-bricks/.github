@@ -27,7 +27,7 @@
 | **CleanMarkdown** | [`13upto200/CleanMarkdown`](https://github.com/13upto200/CleanMarkdown) | Ablenkungsfreier Markdown-Reader und -Editor mit PDF-Export |
 | **DokuReader** | [`13upto200/DokuReader`](https://github.com/13upto200/DokuReader) | Local-First-Dokumentenbibliothek mit Themenbäumen, Lesestatus und PDF-Bündelung |
 | **DokuZen** | [`13upto200/DokuZen`](https://github.com/13upto200/DokuZen) | Plattformübergreifende Dokumenten-, PDF-, OCR-, Schwärzungs- und Konvertierungssuite |
-| **LitZentrum** | [`13upto200/LitZentrum`](https://github.com/13upto200/LitZentrum) | Akademischer Literaturkatalog, BibTeX-Verwaltung und PDF-Arbeitsbereich |
+| **LitZen** | [`13upto200/LitZen`](https://github.com/13upto200/LitZen) | Akademischer Literaturkatalog, BibTeX-Verwaltung und PDF-Arbeitsbereich |
 | **llm-note** | [`13upto200/llm-note`](https://github.com/13upto200/llm-note) | Lokales SQLite-Notizbuch für Menschen, beschrieben durch KI-Assistenten |
 | **MailProcessor** | [`13upto200/MailProcessor`](https://github.com/13upto200/MailProcessor) | System-Tray-Starter für die lokalen Mail-Erfassungswerkzeuge |
 | **MediaBrain** | [`13upto200/MediaBrain`](https://github.com/13upto200/MediaBrain) | Lokale Medienbibliothek und Playlist-Verwaltung auf SQLite-Basis |
