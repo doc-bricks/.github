@@ -21,7 +21,7 @@ MOVED_REPOS = (
     "CleanMarkdown",
     "DokuReader",
     "DokuZen",
-    "LitZentrum",
+    "LitZen",
     "llm-note",
     "MailProcessor",
     "MediaBrain",

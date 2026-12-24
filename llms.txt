@@ -17,7 +17,7 @@ Redirect profile repository: https://github.com/doc-bricks/.github
   Local-first document library, topic trees, reading state, and PDF bundling.
 - DokuZen: https://github.com/13upto200/DokuZen
   Cross-platform document, PDF, OCR, redaction, and conversion suite.
-- LitZentrum: https://github.com/13upto200/LitZentrum
+- LitZen: https://github.com/13upto200/LitZen
   Academic literature catalog, BibTeX management, and PDF workspace.
 - llm-note: https://github.com/13upto200/llm-note
   Local-first SQLite notebook written by AI assistants on your behalf.
