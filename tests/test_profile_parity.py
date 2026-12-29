@@ -152,6 +152,6 @@ def test_umlauts_in_german_sections(file_contents):
 
 def test_security_policy_invariants(file_contents):
     sec_content = file_contents["security"]
-    for contact in ("security@open-bricks.org", "lukas@open-bricks.org", "support@lukasgeiger.com"):
+    for contact in ("kontakt@lukas-geiger-ai.de",):
         assert contact in sec_content
     assert "GitHub Security Advisories" in sec_content
